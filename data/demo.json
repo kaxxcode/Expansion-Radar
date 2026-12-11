@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "label": "Demonstration data (fictional)",
+    "warning": "Every company, person, event and URL in this file is fictional. URLs point to example.com. Do not use for outreach."
+  },
+  "prospects": [
+    {
+      "id": "demo-fertility-network",
+      "company": "Demo Fertility Network",
+      "website": "https://example.com/demo-fertility",
+      "segment": "IVF & fertility",
+      "headquarters": "Bengaluru",
+      "overview": "FICTIONAL. A fertility chain operating clinics across South and West India, offering IVF, IUI and fertility preservation.",
+      "footprint": "22 clinics in 14 cities",
+      "trigger": {
+        "type": "funded_expansion",
+        "summary": "Raised a growth round to open 15 new fertility clinics across tier-2 cities over the next 18 months.",
+        "date": "2026-11-18",
+        "sourceUrl": "https://example.com/demo/news/fertility-network-funding",
+        "sourceTitle": "Example Business Daily",
+        "plannedFacilities": 15
+      },
+      "financialNeeds": [
+        { "category": "procurement", "inference": "Purchase orders for lab equipment, incubators and clinic fit-outs across 15 sites.", "basis": "Announcement states 15 new clinics in 18 months." },
+        { "category": "vendor_payments", "inference": "Many new contractors and medical-equipment vendors to onboard and pay on milestones.", "basis": "Greenfield clinics in new cities imply new local vendors." },
+        { "category": "decentralized_spend", "inference": "Clinic managers in new cities need controlled local spend before launch.", "basis": "Expansion into tier-2 cities away from the Bengaluru HQ." },
+        { "category": "expense_approvals", "inference": "Pre-launch hiring and travel for site teams will need approval workflows.", "basis": "15 openings over 18 months." }
+      ],
+      "centralizedFinanceSignals": [
+        { "signal": "Group CFO role overseeing finance for all clinics.", "sourceUrl": "https://example.com/demo/fertility/leadership" },
+        { "signal": "Central procurement team listed on careers page.", "sourceUrl": "https://example.com/demo/fertility/careers" }
+      ],
+      "decisionMaker": {
+        "name": "Sample Person A",
+        "designation": "Chief Financial Officer",
+        "sourceUrl": "https://example.com/demo/fertility/leadership",
+        "verifiedOn": "2026-12-01"
+      },
+      "whyNow": "Funding just closed and site selection is underway: spend policies set now apply to all 15 openings.",
+      "volopayProducts": ["Procurement", "Vendor payments", "Corporate cards"],
+      "researchedOn": "2026-12-01"
+    },
+    {
+      "id": "demo-eye-care-group",
+      "company": "Demo Eye Care Group",
+      "website": "https://example.com/demo-eye",
+      "segment": "Eye care",
+      "headquarters": "Chennai",
+      "overview": "FICTIONAL. An ophthalmology chain providing cataract, LASIK and retina treatment through hospitals and vision centres.",
+      "footprint": "40 eye hospitals",
+      "trigger": {
+        "type": "multi_facility_expansion",
+        "summary": "Announced 10 new eye hospitals in Maharashtra and Gujarat by FY28.",
+        "date": "2026-10-05",
+        "sourceUrl": "https://example.com/demo/news/eye-care-expansion",
+        "sourceTitle": "Example Health News",
+        "plannedFacilities": 10
+      },
+      "financialNeeds": [
+        { "category": "procurement", "inference": "Capital equipment purchases (phaco machines, OT setups) per hospital.", "basis": "10 new hospitals announced." },
+        { "category": "vendor_payments", "inference": "Construction and equipment vendors paid against milestones in two new states.", "basis": "Entry into Maharashtra and Gujarat." }
+      ],
+      "centralizedFinanceSignals": [
+        { "signal": "Annual report describes a shared-services finance function in Chennai.", "sourceUrl": "https://example.com/demo/eye/annual-report" }
+      ],
+      "decisionMaker": {
+        "name": "Sample Person B",
+        "designation": "Group CFO",
+        "sourceUrl": "https://example.com/demo/eye/investor-relations",
+        "verifiedOn": "2026-12-01"
+      },
+      "whyNow": "Expansion into two new states starts next quarter; vendor onboarding begins before construction.",
+      "volopayProducts": ["Procurement", "Vendor payments"],
+      "researchedOn": "2026-12-01"
+    },
+    {
+      "id": "demo-diagnostics-labs",
+      "company": "Demo Diagnostics Labs",
+      "website": "https://example.com/demo-diagnostics",
+      "segment": "Diagnostics",
+      "headquarters": "Pune",
+      "overview": "FICTIONAL. A pathology and radiology network with processing labs and collection centres.",
+      "footprint": "6 regional labs, 300+ collection centres",
+      "trigger": {
+        "type": "multi_facility_expansion",
+        "summary": "Plans 4 new regional processing labs and 120 collection centres in 2027.",
+        "date": "2026-08-22",
+        "sourceUrl": "https://example.com/demo/news/diagnostics-labs-plan",
+        "sourceTitle": "Example Markets",
+        "plannedFacilities": 4
+      },
+      "financialNeeds": [
+        { "category": "decentralized_spend", "inference": "Hundreds of collection centres need small, controlled local spend (consumables, logistics).", "basis": "120 new collection centres planned." },
+        { "category": "expense_approvals", "inference": "Phlebotomist travel and logistics expenses across new territories.", "basis": "Home-collection network expanding with new centres." },
+        { "category": "vendor_payments", "inference": "Reagent and logistics vendors for 4 new labs.", "basis": "4 new regional labs." }
+      ],
+      "centralizedFinanceSignals": [
+        { "signal": "Finance controller job post mentions centralized AP for all labs.", "sourceUrl": "https://example.com/demo/diagnostics/jobs/finance-controller" },
+        { "signal": "DRHP-style filing lists a central treasury function.", "sourceUrl": "https://example.com/demo/diagnostics/filing" }
+      ],
+      "decisionMaker": {
+        "name": "Sample Person C",
+        "designation": "VP Finance",
+        "sourceUrl": "https://example.com/demo/diagnostics/team",
+        "verifiedOn": "2026-11-28"
+      },
+      "whyNow": "Collection-centre rollout means many small spenders soon; card and approval controls scale better than reimbursements.",
+      "volopayProducts": ["Corporate cards", "Expense management", "Vendor payments"],
+      "researchedOn": "2026-11-28"
+    },
+    {
+      "id": "demo-dental-clinics",
+      "company": "Demo Dental Clinics",
+      "website": "https://example.com/demo-dental",
+      "segment": "Dental",
+      "headquarters": "Hyderabad",
+      "overview": "FICTIONAL. A chain of dental clinics focused on aligners, implants and general dentistry.",
+      "footprint": "35 clinics",
+      "trigger": {
+        "type": "single_facility",
+        "summary": "Opened a flagship dental centre with an in-house aligner lab.",
+        "date": "2026-11-02",
+        "sourceUrl": "https://example.com/demo/news/dental-flagship",
+        "sourceTitle": "Example City Times"
+      },
+      "financialNeeds": [
+        { "category": "procurement", "inference": "Aligner lab materials and 3D printers bought centrally.", "basis": "In-house aligner lab at the new flagship." }
+      ],
+      "centralizedFinanceSignals": [],
+      "decisionMaker": {
+        "name": "Sample Person D",
+        "designation": "Head of Finance",
+        "sourceUrl": "",
+        "verifiedOn": ""
+      },
+      "whyNow": "New lab adds recurring materials purchasing, but there is only one facility, so the trigger is weaker.",
+      "volopayProducts": ["Procurement"],
+      "researchedOn": "2026-11-20",
+      "notes": "Decision-maker found on a third-party list without a URL. Not verified, so 0 points."
+    },
+    {
+      "id": "demo-dialysis-centres",
+      "company": "Demo Dialysis Centres",
+      "website": "https://example.com/demo-dialysis",
+      "segment": "Dialysis",
+      "headquarters": "New Delhi",
+      "overview": "FICTIONAL. A network of dialysis centres, often run inside partner hospitals.",
+      "footprint": "90 centres in 60 districts",
+      "trigger": {
+        "type": "multi_facility_expansion",
+        "summary": "Won a state tender to set up 25 dialysis units in district hospitals.",
+        "date": "2026-03-14",
+        "sourceUrl": "https://example.com/demo/news/dialysis-tender",
+        "sourceTitle": "Example Gov Tenders",
+        "plannedFacilities": 25
+      },
+      "financialNeeds": [
+        { "category": "decentralized_spend", "inference": "District-level unit managers need small local spend for consumables and repairs.", "basis": "25 units spread across district hospitals." },
+        { "category": "vendor_payments", "inference": "Recurring consumables vendors across many districts.", "basis": "Tender requires units to be operational within 9 months." }
+      ],
+      "centralizedFinanceSignals": [
+        { "signal": "Central finance team in New Delhi handles all vendor payments.", "sourceUrl": "https://example.com/demo/dialysis/about" }
+      ],
+      "decisionMaker": null,
+      "whyNow": "Units are opening in phases through 2027, so later phases can still adopt new controls.",
+      "volopayProducts": ["Corporate cards", "Vendor payments"],
+      "researchedOn": "2026-11-25"
+    },
+    {
+      "id": "demo-oncology-care",
+      "company": "Demo Oncology Care",
+      "website": "https://example.com/demo-oncology",
+      "segment": "Oncology",
+      "headquarters": "Kolkata",
+      "overview": "FICTIONAL. A cancer-care provider running day-care chemotherapy and radiation centres.",
+      "footprint": "12 centres",
+      "trigger": {
+        "type": "funded_expansion",
+        "summary": "Board approved capex for 6 new radiation therapy centres in eastern India.",
+        "date": "2025-09-30",
+        "sourceUrl": "https://example.com/demo/news/oncology-capex",
+        "sourceTitle": "Example Finance Wire",
+        "plannedFacilities": 6
+      },
+      "financialNeeds": [
+        { "category": "procurement", "inference": "High-value linear accelerator procurement with multi-stage approvals.", "basis": "Capex approved for 6 radiation centres." }
+      ],
+      "centralizedFinanceSignals": [
+        { "signal": "Group CFO named in board resolution.", "sourceUrl": "https://example.com/demo/oncology/board-resolution" },
+        { "signal": "Centralized purchase committee described in annual report.", "sourceUrl": "https://example.com/demo/oncology/annual-report" }
+      ],
+      "decisionMaker": {
+        "name": "Sample Person E",
+        "designation": "Group CFO",
+        "sourceUrl": "https://example.com/demo/oncology/board-resolution",
+        "verifiedOn": "2026-11-30"
+      },
+      "whyNow": "Strong fit, but the announcement is over a year old and procurement may already be done.",
+      "volopayProducts": ["Procurement"],
+      "researchedOn": "2026-11-30"
+    },
+    {
+      "id": "demo-physio-chain",
+      "company": "Demo Physio Chain",
+      "segment": "Physiotherapy & rehab",
+      "headquarters": "Mumbai",
+      "overview": "FICTIONAL. A physiotherapy and sports-rehab clinic chain.",
+      "trigger": {
+        "type": "indirect_signal",
+        "summary": "Posted 18 'centre manager' job openings in new cities.",
+        "date": "2026-11-25",
+        "sourceUrl": "https://example.com/demo/physio/jobs",
+        "sourceTitle": "Example Jobs Board"
+      },
+      "financialNeeds": [
+        { "category": "expense_approvals", "inference": "New centre managers will raise local expenses that need approval.", "basis": "18 centre-manager openings." }
+      ],
+      "centralizedFinanceSignals": [],
+      "decisionMaker": null,
+      "whyNow": "Hiring suggests openings soon, but there is no formal expansion announcement yet. Watch this one.",
+      "volopayProducts": ["Expense management"],
+      "researchedOn": "2026-11-26"
+    },
+    {
+      "id": "demo-skin-clinics",
+      "company": "Demo Skin Clinics",
+      "segment": "Dermatology",
+      "headquarters": "Ahmedabad",
+      "overview": "FICTIONAL. A dermatology and aesthetics clinic chain.",
+      "trigger": {
+        "type": "multi_facility_expansion",
+        "summary": "Founder interview mentions plans for 20 new clinics.",
+        "date": "2026-10-20",
+        "sourceUrl": "",
+        "sourceTitle": "Podcast (no link found)"
+      },
+      "financialNeeds": [],
+      "centralizedFinanceSignals": [],
+      "decisionMaker": null,
+      "whyNow": "Unverified: no source URL for the expansion claim, so it scores 0 for trigger and recency.",
+      "volopayProducts": [],
+      "researchedOn": "2026-11-26",
+      "notes": "Example of an unverified lead. Missing evidence earns no points."
+    }
+  ],
+  "outreach": []
+}

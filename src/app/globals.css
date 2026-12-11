@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --font-sans: "Inter", "Inter var", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --color-canvas: #ffffff;
+  --color-sidebar: #fafafb;
+  --color-subtle: #f6f6f8;
+  --color-line: #e8e8ec;
+  --color-line-strong: #d9d9e0;
+  --color-ink: #1b1b1f;
+  --color-ink-2: #3c3d44;
+  --color-muted: #6e7079;
+  --color-faint: #9a9ca5;
+
+  --color-accent: #5b3fe4;
+  --color-accent-hover: #4c32cf;
+  --color-accent-soft: #f2efff;
+  --color-accent-line: #ddd5ff;
+
+  --color-ok: #1f8a5b;
+  --color-ok-soft: #ebf7f1;
+  --color-warn: #a86411;
+  --color-warn-soft: #fdf4e7;
+  --color-bad: #c0392b;
+  --color-bad-soft: #fcefed;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+html, body { height: 100%; }
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "cv11", "ss01";
 }
+::selection { background: var(--color-accent-soft); }
+*:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; border-radius: 4px; }
+.tabular { font-variant-numeric: tabular-nums; }
+
+@keyframes panel-in { from { transform: translateX(16px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+.anim-panel { animation: panel-in 140ms ease-out; }
+.anim-fade { animation: fade-in 120ms ease-out; }
+@media (prefers-reduced-motion: reduce) { .anim-panel, .anim-fade { animation: none; } }
