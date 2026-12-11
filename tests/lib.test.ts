@@ -127,3 +127,21 @@ describe("outreach", () => {
     });
   });
 });
+
+describe("data/mock-prospects.csv", () => {
+  it("imports cleanly with the app's columns and covers every score band", async () => {
+    const fs = await import("node:fs");
+    const { CSV_COLUMNS } = await import("../src/lib/csv");
+    const text = fs.readFileSync("data/mock-prospects.csv", "utf8");
+    expect(parseCsv(text)[0]).toEqual(CSV_COLUMNS);
+    const r = parseImport("mock-prospects.csv", text);
+    expect(r.prospects).toHaveLength(20);
+    r.prospects.forEach((p) => {
+      expect(p.company.startsWith("Mock ")).toBe(true);
+      [p.website, p.trigger.sourceUrl, p.decisionMaker?.sourceUrl].filter(Boolean).forEach((u) => expect(u).toMatch(/^https:\/\/example\.com\//));
+    });
+    const scored = r.prospects.map((p) => ({ id: p.id, s: scoreProspect(p, TODAY), v: verificationFor(p) }));
+    for (const k of ["high", "medium", "low"]) expect(scored.some((x) => x.s.priority === k)).toBe(true);
+    for (const k of ["verified", "partial", "unverified"]) expect(scored.some((x) => x.v === k)).toBe(true);
+  });
+});

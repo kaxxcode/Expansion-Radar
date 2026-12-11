@@ -64,6 +64,8 @@ Choose one:
 1. **Bundle it (all reviewers see it):** save the dataset as `data/prospects.json` (format below), commit it to the **private** repo and redeploy.
 2. **Import in the browser:** go to Import & export and drop the JSON or CSV file. Data is stored only in that browser's localStorage.
 
+**Mock data for testing:** `data/mock-prospects.csv` holds 20 fictional companies (all named "Mock …", with `example.com` URLs) in the import format, covering high, medium and low scores and every verification state. Import it on the Import & export page to try the CSV workflow. Never use it for outreach.
+
 JSON format: `{ "prospects": [...], "outreach": [...] }` or a plain array of prospects. The full field list is in `src/lib/types.ts`, and `data/demo.json` shows a working example. For CSV, download the blank template from Import & export. Nested data is flattened into columns such as `need_procurement`, `need_procurement_basis`, `finance_signal_1` and `finance_signal_1_url`, and products are separated with `|`.
 
 Import never invents data. Rows without a company are skipped, unknown trigger types become `indirect_signal`, and a warning is shown for every missing source.
