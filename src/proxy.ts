@@ -2,8 +2,7 @@
 // bundles that contain data/prospects.json. Credentials come from env vars.
 //
 // - REVIEWER_USERNAME / REVIEWER_PASSWORD set  → login required
-// - not set in development                     → open (local work)
-// - not set in production                      → blocked (fail closed)
+// - not set                                    → open to anyone with the link
 
 import { NextResponse, type NextRequest } from "next/server";
 
@@ -17,10 +16,7 @@ export function proxy(req: NextRequest) {
   const user = process.env.REVIEWER_USERNAME;
   const pass = process.env.REVIEWER_PASSWORD;
 
-  if (!user || !pass) {
-    if (process.env.NODE_ENV !== "production") return NextResponse.next();
-    return new NextResponse("Access is not configured. Set REVIEWER_USERNAME and REVIEWER_PASSWORD.", { status: 503 });
-  }
+  if (!user || !pass) return NextResponse.next();
 
   const header = req.headers.get("authorization") ?? "";
   if (header.startsWith("Basic ")) {

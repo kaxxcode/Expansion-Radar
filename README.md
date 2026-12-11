@@ -53,7 +53,7 @@ npm run lint
 npm run build && npm start
 ```
 
-`npm start` (production mode) **requires** `REVIEWER_USERNAME` and `REVIEWER_PASSWORD`. Without them it returns 503 instead of exposing data. For local production testing, copy `.env.example` to `.env.local` and set values there.
+Login is optional. If `REVIEWER_USERNAME` and `REVIEWER_PASSWORD` are set, every page asks for them. If they are not set, the site is open to anyone with the link. To test the login locally, copy `.env.example` to `.env.local` and set the values there.
 
 ---
 
@@ -110,7 +110,7 @@ Verification status: **Verified** = sourced and dated trigger plus a sourced dec
 
 1. Push this repository to a **private** GitHub repository.
 2. Import it in Vercel. The framework (Next.js) is detected automatically.
-3. Under Settings → Environment Variables, set `REVIEWER_USERNAME` and `REVIEWER_PASSWORD` for Production and Preview.
+3. Optional: to require a login, set `REVIEWER_USERNAME` and `REVIEWER_PASSWORD` under Settings → Environment Variables (Production and Preview), then redeploy.
 4. Deploy, then share the URL and the credentials **separately**, and only with authorized reviewers.
 
 Any Node host works as well:
@@ -121,7 +121,7 @@ npm ci && npm run build && REVIEWER_USERNAME=... REVIEWER_PASSWORD=... npm start
 
 ### Access control and privacy
 
-- `src/proxy.ts` (the Next.js 16 replacement for middleware) puts **HTTP Basic Auth in front of every request**, including `/_next/static` bundles, so the bundled dataset can't be fetched without credentials. Production fails closed with a 503 if no credentials are set.
+- `src/proxy.ts` (the Next.js 16 replacement for middleware) puts **HTTP Basic Auth in front of every request**, including `/_next/static` bundles, so the bundled dataset can't be fetched without credentials. **This only applies when both variables are set.** Without them the deployment is public, so set them before you commit real prospect data.
 - Pages send `noindex, nofollow` (meta tag and `X-Robots-Tag`) and `Referrer-Policy: no-referrer`.
 - Keep the GitHub repo **private**. `.env*` files are git-ignored except `.env.example`.
 - For stronger protection on Vercel, also turn on **Deployment Protection** (Vercel Authentication), which limits access to members of your Vercel team.
