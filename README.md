@@ -141,7 +141,8 @@ src/lib/importer.ts            JSON/CSV validation
 src/lib/store.tsx              localStorage-backed store
 src/app/page.tsx               landing page
 src/app/(app)/*/page.tsx       overview, prospects, outreach, data, methodology
-src/components/                Shell (sidebar + ⌘K), ProspectPanel, ui primitives, icons
+public/brand/                  logo.png (mark + wordmark), mark.png (icon) · src/app/icon.png = favicon
+src/components/                Brand (logo), Shell (sidebar + ⌘K), ProspectPanel, ui primitives, icons
 src/proxy.ts                   Basic Auth for reviewers
 tests/lib.test.ts              unit tests
 ```

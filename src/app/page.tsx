@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { demoDataset, useStore } from "@/lib/store";
 import { hasVerifiedSignal, scoreProspect, TRIGGER_LABELS, verificationFor } from "@/lib/scoring";
-import { Logo } from "@/components/Shell";
+import { LogoLockup, LogoMark } from "@/components/Brand";
 import { Badge, fmtDate, PriorityBadge, ScoreBar, VerificationBadge } from "@/components/ui";
 import { IconArrowRight, IconBook, IconData, IconOutreach, IconOverview, IconProspects, IconSearch } from "@/components/icons";
 
@@ -49,8 +49,7 @@ export default function LandingPage() {
       <header className="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-line">
         <div className="max-w-[1120px] mx-auto h-14 px-6 flex items-center gap-8">
           <Link href="/" className="flex items-center gap-2">
-            <Logo />
-            <span className="text-sm font-semibold tracking-tight">Expansion Radar</span>
+            <LogoLockup height={26} />
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-[13px] text-muted">
             <a href="#how" className="hover:text-ink">How it works</a>
@@ -245,7 +244,7 @@ export default function LandingPage() {
 
       <footer className="border-t border-line">
         <div className="max-w-[1120px] mx-auto px-6 h-14 flex items-center justify-between text-xs text-faint">
-          <span className="flex items-center gap-2"><Logo /> Expansion Radar · Volopay Growth</span>
+          <span className="flex items-center gap-2"><LogoMark size={16} /> Expansion Radar · Volopay Growth</span>
           <span>Internal and confidential. Access is limited to authorized reviewers.</span>
         </div>
       </footer>

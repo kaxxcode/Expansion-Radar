@@ -7,6 +7,7 @@ import { useScored, useStore } from "@/lib/store";
 import { cx, Kbd, PriorityBadge, ToastProvider } from "./ui";
 import { IconBook, IconData, IconOutreach, IconOverview, IconProspects, IconSearch } from "./icons";
 import ProspectPanel from "./ProspectPanel";
+import { LogoMark } from "./Brand";
 
 const NAV = [
   { href: "/overview", label: "Overview", icon: IconOverview },
@@ -15,14 +16,6 @@ const NAV = [
   { href: "/data", label: "Import & export", icon: IconData },
   { href: "/methodology", label: "Methodology", icon: IconBook },
 ];
-
-export function Logo() {
-  return (
-    <span className="size-5 rounded-[5px] bg-accent grid place-items-center" aria-hidden>
-      <svg viewBox="0 0 16 16" className="size-3 text-white" fill="none" stroke="currentColor" strokeWidth={2}><circle cx="8" cy="8" r="2" /><path d="M8 2.5a5.5 5.5 0 015.5 5.5" /></svg>
-    </span>
-  );
-}
 
 export default function Shell({ children }: { children: React.ReactNode }) {
   const { hydrated, dataset, selectedId } = useStore();
@@ -50,9 +43,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       <div className="flex h-screen overflow-hidden">
         <aside className="w-[232px] shrink-0 border-r border-line bg-sidebar flex flex-col">
           <Link href="/" className="h-12 flex items-center gap-2 px-4" title="Back to landing page">
-            <span className="size-5 rounded-[5px] bg-accent grid place-items-center" aria-hidden>
-              <svg viewBox="0 0 16 16" className="size-3 text-white" fill="none" stroke="currentColor" strokeWidth={2}><circle cx="8" cy="8" r="2" /><path d="M8 2.5a5.5 5.5 0 015.5 5.5" /></svg>
-            </span>
+            <LogoMark size={20} />
             <span className="text-[13px] font-semibold tracking-tight">Expansion Radar</span>
             <span className="ml-auto text-[10px] font-medium text-faint uppercase tracking-wide">Volopay</span>
           </Link>
